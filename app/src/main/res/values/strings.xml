@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">ActSpeed</string>
+        <string name="title">Average Speed Calculator</string>
+        <string name="time_label">Time:</string>
+        <string name="distance_label">Distance:</string>
+        <string name="strCalculate">CALCULATE SPEED</string>
+        <string name="result_placeholder">Average Speed: </string>
+    </resources>
